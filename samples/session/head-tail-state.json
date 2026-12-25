@@ -1,0 +1,24 @@
+{
+  "odds": {
+    "1": 1.9,
+    "2": 3.7,
+    "3": 7.5,
+    "4": 15,
+    "5": 30,
+    "6": 60
+  },
+  "recent_bets": [],
+  "round": {
+    "coins": [
+      "HEAD",
+      "TAIL",
+      "TAIL",
+      "HEAD",
+      "HEAD",
+      "TAIL"
+    ],
+    "round_id": 4960,
+    "seconds_left": null,
+    "status": "resolved"
+  }
+}

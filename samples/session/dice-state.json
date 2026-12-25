@@ -1,0 +1,6 @@
+{
+  "max_stake": 5000,
+  "max_target": 98,
+  "min_stake": 10,
+  "min_target": 2
+}

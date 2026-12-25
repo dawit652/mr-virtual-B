@@ -1,0 +1,38 @@
+{
+  "max_stake": 5000,
+  "min_stake": 10,
+  "segments": [
+    {
+      "multiplier": 0,
+      "weight": 490
+    },
+    {
+      "multiplier": 1.2,
+      "weight": 240
+    },
+    {
+      "multiplier": 1.5,
+      "weight": 140
+    },
+    {
+      "multiplier": 2,
+      "weight": 70
+    },
+    {
+      "multiplier": 3,
+      "weight": 35
+    },
+    {
+      "multiplier": 5,
+      "weight": 18
+    },
+    {
+      "multiplier": 10,
+      "weight": 5
+    },
+    {
+      "multiplier": 25,
+      "weight": 2
+    }
+  ]
+}

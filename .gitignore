@@ -1,0 +1,13 @@
+# Settings with your login and database password
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Recorder output (--jsonl data, --log logs/recorder.log)
+data/
+logs/

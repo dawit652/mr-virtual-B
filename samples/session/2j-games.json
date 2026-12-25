@@ -1,0 +1,1237 @@
+{
+  "env": "production",
+  "items": [
+    {
+      "id": 2036,
+      "img": "https://img.et606.com/admin_official2J_2025_9_1_66739467e03412a5417bd2fc_2165723c871511f0b7e1de90ca0e1403",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_4ef54fc2c50b11f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_9_1_66739467e03412a5417bd2fc_1a13aae4871511f0ac62de90ca0e1403",
+      "name": "AVIATOR",
+      "type": "Crypto"
+    },
+    {
+      "id": 1051,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_bec31d2e1e5911f09b5f92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_5f93da82c50c11f095cce6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_bb26924a825911f0a513d6924533a76f",
+      "name": "FORTUNE RABBIT",
+      "type": "Slots"
+    },
+    {
+      "id": 1089,
+      "img": "https://img.et606.com/admin_official2J_2026_7_23_682c41427bcf93a366fd7683_fcc17264866411f1a1b2861d6edc2c56",
+      "img_34": "https://img.et606.com/admin_official2J_2026_7_23_682c41427bcf93a366fd7683_0abda964866511f1a805861d6edc2c56",
+      "img_named": "https://img.et606.com/admin_official2J_2026_7_23_682c41427bcf93a366fd7683_02d203e4866511f1a1b2861d6edc2c56",
+      "name": "NEON GOLD",
+      "type": "Slots"
+    },
+    {
+      "id": 2026,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_a301f7ba1e5c11f0a6686e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_e9a2fa02c50f11f0b808727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_9508a342825d11f0bc03d6924533a76f",
+      "name": "CRASH II",
+      "type": "Crypto"
+    },
+    {
+      "id": 1039,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_c99528ec1e5d11f097e16e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_ca6c5588c51011f095cce6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_fb4c4f72825e11f09eb326d697eede04",
+      "name": "GOLDEN CENTURY",
+      "type": "Slots"
+    },
+    {
+      "id": 1033,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_1422c6761e5e11f0a6686e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_f3b364aec51011f095cce6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_3d61a416825f11f0a193d6924533a76f",
+      "name": "MONEY MANIA",
+      "type": "Slots"
+    },
+    {
+      "id": 1036,
+      "img": "",
+      "img_34": "https://img.et606.com/admin_official2J_2026_11_5_6822e7dc70ba4189d0accccf_af7c1494d8c311f1a3fbcaff170e338f",
+      "img_named": "https://img.et606.com/admin_official2J_2026_11_5_6822e7dc70ba4189d0accccf_acfad278d8c311f181c3caff170e338f",
+      "name": "Fortune Tiger",
+      "type": "Slots"
+    },
+    {
+      "id": 1037,
+      "img": "",
+      "img_34": "https://img.et606.com/admin_official2J_2026_11_5_6822e7dc70ba4189d0accccf_21ac2236d8c211f1a1f9721f5aa506a2",
+      "img_named": "https://img.et606.com/admin_official2J_2026_11_5_6822e7dc70ba4189d0accccf_8c2ef632d8c311f1a1f9721f5aa506a2",
+      "name": "Golden Ox",
+      "type": "Slots"
+    },
+    {
+      "id": 1048,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_3009b6801e5c11f0a6686e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_6c995368c50e11f0ace8727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_0c108398825d11f0a04526d697eede04",
+      "name": "GOLDEN BUFFALO",
+      "type": "Slots"
+    },
+    {
+      "id": 1059,
+      "img": "https://img.et606.com/admin_official2J_2025_6_17_66739467e03412a5417bd2fc_22cfa5ce4b4811f0bc2c3aa33eaec13e",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_f878f274c50b11f08396727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_0d243864825911f08a42d6924533a76f",
+      "name": "FORTUNE GEMS",
+      "type": "Slots"
+    },
+    {
+      "id": 1023,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_abb891321e5e11f09b5f92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_5fa9dde6c51111f0b501e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_f1dd3734825f11f0a04526d697eede04",
+      "name": "RISING FORTUNES",
+      "type": "Slots"
+    },
+    {
+      "id": 1079,
+      "img": "https://img.et606.com/admin_official2J_2025_11_18_682c41427bcf93a366fd7683_f80da746c45511f08283e64db9d74c92",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_1138adf0c50b11f095cce6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_11_18_682c41427bcf93a366fd7683_fd179490c45511f0a684328b73c209f4",
+      "name": "LABUBU'S LUCKY BOX",
+      "type": "Slots"
+    },
+    {
+      "id": 1056,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_1007162c1e5a11f09d0b92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_b09e2676c50c11f08396727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_647b231a825a11f0b74426d697eede04",
+      "name": "RAILROAD RICHES",
+      "type": "Slots"
+    },
+    {
+      "id": 1072,
+      "img": "https://img.et606.com/admin_official2J_2025_9_8_66739467e03412a5417bd2fc_e30abbca8c8511f089fe1a84eb930cdb",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_3a55808cc50b11f0b6e2e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_9_8_66739467e03412a5417bd2fc_e7f2f4cc8c8511f0b16c1a84eb930cdb",
+      "name": "KING KONG",
+      "type": "Slots"
+    },
+    {
+      "id": 1081,
+      "img": "https://img.et606.com/admin_official2J_2026_3_3_682c41427bcf93a366fd7683_0ed00dd616cf11f1a4d6deba417842f1",
+      "img_34": "https://img.et606.com/admin_official2J_2026_7_23_682c41427bcf93a366fd7683_e28d4404866e11f1b493861d6edc2c56",
+      "img_named": "https://img.et606.com/admin_official2J_2026_3_3_682c41427bcf93a366fd7683_14f2019c16cf11f1a3a21e696f26bf35",
+      "name": "WILD BANDITO",
+      "type": "Slots"
+    },
+    {
+      "id": 4001,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_913ee28a1e5d11f097e16e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_a0f290e6c51011f08396727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_b52746dc825e11f09be3d6924533a76f",
+      "name": "FISHDOM",
+      "type": "Fish"
+    },
+    {
+      "id": 1054,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_557dfc301e5911f0a3cf92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_210aedf0c50c11f0b6e2e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_58ad8178825911f0b74426d697eede04",
+      "name": "FORTUNE MOUSE",
+      "type": "Slots"
+    },
+    {
+      "id": 1032,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_2ef84ed01e5e11f0884992807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_fe6d50f8c51011f095cce6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_4cd8e044825f11f0a513d6924533a76f",
+      "name": "JIN JI MAHJONG",
+      "type": "Slots"
+    },
+    {
+      "id": 1095,
+      "img": "https://img.et606.com/admin_official2J_2026_10_9_682c41427bcf93a366fd7683_343e060cc3ba11f1a746ba509234eb20",
+      "img_34": "https://img.et606.com/admin_official2J_2026_10_9_682c41427bcf93a366fd7683_53276ad6c3ba11f1b80e42f043c23e3d",
+      "img_named": "https://img.et606.com/admin_official2J_2026_10_9_682c41427bcf93a366fd7683_3a61866cc3ba11f1b84842f043c23e3d",
+      "name": "FORTUNE GARUDA 500",
+      "type": "Slots"
+    },
+    {
+      "id": 1047,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_95ee095e1e5911f09d0b92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_49609052c50c11f0b808727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_996c2d22825911f08a42d6924533a76f",
+      "name": "SUPER ACE",
+      "type": "Slots"
+    },
+    {
+      "id": 1088,
+      "img": "https://img.et606.com/admin_official2J_2026_8_18_682c41427bcf93a366fd7683_373e1d809aa511f1ae3fcad507f56634",
+      "img_34": "https://img.et606.com/admin_official2J_2026_8_18_682c41427bcf93a366fd7683_46d2abf89aa511f1999dcad507f56634",
+      "img_named": "https://img.et606.com/admin_official2J_2026_8_18_682c41427bcf93a366fd7683_3de092629aa511f1aa7a028a735817af",
+      "name": "KANGAROO HEIST",
+      "type": "Slots"
+    },
+    {
+      "id": 1082,
+      "img": "https://img.et606.com/admin_official2J_2026_1_15_682c41427bcf93a366fd7683_c6e261b8f1e911f0aace5ed27dbbca8c",
+      "img_34": "https://img.et606.com/admin_official2J_2026_7_23_682c41427bcf93a366fd7683_aa0d57d0866f11f1a1b2861d6edc2c56",
+      "img_named": "https://img.et606.com/admin_official2J_2026_1_15_682c41427bcf93a366fd7683_ca594b5ef1e911f0ac60023fec3d8bb1",
+      "name": "WILD BOUNTY SHOWDOWN",
+      "type": "Slots"
+    },
+    {
+      "id": 1044,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_81e2751c1e5911f09b5f92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_34720590c50c11f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_7af9cbec825911f08a42d6924533a76f",
+      "name": "GATES OF OLYMPUS",
+      "type": "Slots"
+    },
+    {
+      "id": 1066,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_34a03e241e5911f0a6686e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_0e76423ec50c11f095cce6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_316ce680825911f0b5dd26d697eede04",
+      "name": "TRUMP IT",
+      "type": "Slots"
+    },
+    {
+      "id": 1083,
+      "img": "https://img.et606.com/admin_official2J_2026_1_15_682c41427bcf93a366fd7683_f035ccd4f1ea11f0935f023fec3d8bb1",
+      "img_34": "https://img.et606.com/admin_official2J_2026_7_23_682c41427bcf93a366fd7683_83caafd2866f11f1a1b2861d6edc2c56",
+      "img_named": "https://img.et606.com/admin_official2J_2026_1_15_682c41427bcf93a366fd7683_f4765c50f1ea11f0ac60023fec3d8bb1",
+      "name": "LUCKY NEKO",
+      "type": "Slots"
+    },
+    {
+      "id": 1085,
+      "img": "https://img.et606.com/admin_official2J_2026_5_20_682c41427bcf93a366fd7683_99d9bfa4541811f1984d1a99242a3569",
+      "img_34": "https://img.et606.com/admin_official2J_2026_5_20_682c41427bcf93a366fd7683_a6e4eb92541811f189401a99242a3569",
+      "img_named": "https://img.et606.com/admin_official2J_2026_5_20_682c41427bcf93a366fd7683_9f42627a541811f18ee3bea96cf321fa",
+      "name": "PANDA MAGIC",
+      "type": "Slots"
+    },
+    {
+      "id": 1084,
+      "img": "https://img.et606.com/admin_official2J_2026_5_20_682c41427bcf93a366fd7683_d3bce04a541611f18743bea96cf321fa",
+      "img_34": "https://img.et606.com/admin_official2J_2026_5_20_682c41427bcf93a366fd7683_facd80cc541611f18743bea96cf321fa",
+      "img_named": "https://img.et606.com/admin_official2J_2026_5_20_682c41427bcf93a366fd7683_cc7718e6541611f191debea96cf321fa",
+      "name": "TRI-BALL LIGHTNING",
+      "type": "Slots"
+    },
+    {
+      "id": 1092,
+      "img": "https://img.et606.com/admin_official2J_2026_10_9_682c41427bcf93a366fd7683_52d3f4eec3bc11f1983d42f043c23e3d",
+      "img_34": "https://img.et606.com/admin_official2J_2026_10_9_682c41427bcf93a366fd7683_61602d16c3bc11f1b84842f043c23e3d",
+      "img_named": "https://img.et606.com/admin_official2J_2026_10_9_682c41427bcf93a366fd7683_59975a14c3bc11f1b88eba509234eb20",
+      "name": "COIN STRIKE 2",
+      "type": "Slots"
+    },
+    {
+      "id": 1067,
+      "img": "https://img.et606.com/admin_official2J_2025_5_29_66739467e03412a5417bd2fc_98eb33ae3c6b11f0ac0b7e1ae31d7fc1",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_a95f3c3ec50b11f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_e18fa776825611f0b815d6924533a76f",
+      "name": "FATHER KIM",
+      "type": "Slots"
+    },
+    {
+      "id": 1086,
+      "img": "https://img.et606.com/admin_official2J_2026_3_31_682c41427bcf93a366fd7683_1e00df582ccb11f1b8b5e29ec42e4df5",
+      "img_34": "https://img.et606.com/admin_official2J_2026_7_23_682c41427bcf93a366fd7683_8a58a9b2866a11f1b66ac2b3254655a6",
+      "img_named": "https://img.et606.com/admin_official2J_2026_3_31_682c41427bcf93a366fd7683_22b2174c2ccb11f1821386bcb971bb01",
+      "name": "AFRICAN BUFFALO",
+      "type": "Slots"
+    },
+    {
+      "id": 1096,
+      "img": "https://img.et606.com/game_resource/1096/default/resource_url/8d52b6721a5644b9aee9e1e0afe6f6b9",
+      "img_34": "https://img.et606.com/game_resource/1096/default/resource_three_four_url/4835d65089f64dcf9b7682919f05fb0a",
+      "img_named": "https://img.et606.com/game_resource/1096/default/resource_with_name_url/2ee329cd5f51404383dd530040efc560",
+      "name": "LEGACY OF DEAD",
+      "type": "Slots"
+    },
+    {
+      "id": 1094,
+      "img": "https://img.et606.com/game_resource/1094/default/resource_url/0f957f136c484e5080b172ffba81813f",
+      "img_34": "https://img.et606.com/game_resource/1094/default/resource_three_four_url/72d82400dae04e7198a7cc6824624195",
+      "img_named": "https://img.et606.com/game_resource/1094/default/resource_with_name_url/82b6a68859fa4533bde1bbfc19602f2e",
+      "name": "TRIPLE FORTUNE GOD",
+      "type": "Slots"
+    },
+    {
+      "id": 1101,
+      "img": "https://img.et606.com/game_resource/1101/default/resource_url/bc77d4a68e8e49ceb7dd347486d21670",
+      "img_34": "https://img.et606.com/game_resource/1101/default/resource_three_four_url/5c5172b44ee4426c9838e3a6422b11e0",
+      "img_named": "https://img.et606.com/game_resource/1101/default/resource_with_name_url/5c2438e621c04d20801b7aaaa77f81e2",
+      "name": "ROCKET RICHES",
+      "type": "Slots"
+    },
+    {
+      "id": 1097,
+      "img": "https://img.et606.com/admin_official2J_2026_11_16_681c0921bec5367a13422fcf_8070d68ee1a711f192a98e23fc36a54f",
+      "img_34": "https://img.et606.com/admin_official2J_2026_11_16_681c0921bec5367a13422fcf_873c7540e1a711f1922d8e23fc36a54f",
+      "img_named": "https://img.et606.com/admin_official2J_2026_11_16_681c0921bec5367a13422fcf_837e74bce1a711f18fe6ba3eff04a76f",
+      "name": "GOLD MINE EXPRESS",
+      "type": "Slots"
+    },
+    {
+      "id": 1100,
+      "img": "https://img.et606.com/admin_official2J_2026_11_16_681c0921bec5367a13422fcf_206e5b26e1a711f18fe6ba3eff04a76f",
+      "img_34": "https://img.et606.com/admin_official2J_2026_11_16_681c0921bec5367a13422fcf_272ab054e1a711f196828e23fc36a54f",
+      "img_named": "https://img.et606.com/admin_official2J_2026_11_16_681c0921bec5367a13422fcf_23af1758e1a711f1ab04ba3eff04a76f",
+      "name": "DEVIL'S TREASURES TWINS",
+      "type": "Slots"
+    },
+    {
+      "id": 1087,
+      "img": "https://img.et606.com/admin_official2J_2026_6_22_682c41427bcf93a366fd7683_94f6965c6de911f1b4854afd916d468b",
+      "img_34": "https://img.et606.com/admin_official2J_2026_6_22_682c41427bcf93a366fd7683_9ea324ea6de911f192214afd916d468b",
+      "img_named": "https://img.et606.com/admin_official2J_2026_6_22_682c41427bcf93a366fd7683_99fa439c6de911f1a9b632a6f856477d",
+      "name": "JOKER CARNIVAL",
+      "type": "Slots"
+    },
+    {
+      "id": 1093,
+      "img": "https://img.et606.com/admin_official2J_2026_8_18_682c41427bcf93a366fd7683_4e65414e9aa711f1999dcad507f56634",
+      "img_34": "https://img.et606.com/admin_official2J_2026_8_18_682c41427bcf93a366fd7683_6d7b5b7c9aa711f1999dcad507f56634",
+      "img_named": "https://img.et606.com/admin_official2J_2026_8_18_682c41427bcf93a366fd7683_559c52409aa711f195e4028a735817af",
+      "name": "HAPPY PROSPEROUS",
+      "type": "Slots"
+    },
+    {
+      "id": 1080,
+      "img": "https://img.et606.com/admin_official2J_2026_2_6_682c41427bcf93a366fd7683_a8182d74032511f1b3f66aaebeb4fbdb",
+      "img_34": "https://img.et606.com/admin_official2J_2026_7_23_682c41427bcf93a366fd7683_5f24e9a4866f11f1b66ac2b3254655a6",
+      "img_named": "https://img.et606.com/admin_official2J_2026_2_6_682c41427bcf93a366fd7683_ac73a75e032511f187b07a792471a764",
+      "name": "TRIPLE FORTUNE",
+      "type": "Slots"
+    },
+    {
+      "id": 1078,
+      "img": "https://img.et606.com/admin_official2J_2026_4_15_682c41427bcf93a366fd7683_e1cd862a387411f1b374825fb5e1022c",
+      "img_34": "https://img.et606.com/admin_official2J_2026_4_15_682c41427bcf93a366fd7683_eae97926387411f184ef825fb5e1022c",
+      "img_named": "https://img.et606.com/admin_official2J_2026_4_15_682c41427bcf93a366fd7683_e61eb7a8387411f191b26eede465a6cf",
+      "name": "BUBUGAO",
+      "type": "Slots"
+    },
+    {
+      "id": 1076,
+      "img": "https://img.et606.com/admin_official2J_2025_11_18_682c41427bcf93a366fd7683_a2fec6f0c44f11f0bbd4e64db9d74c92",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_2164ce34c50b11f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_11_18_682c41427bcf93a366fd7683_a9478e98c44f11f0bb62328b73c209f4",
+      "name": "GOLDEN RICHES",
+      "type": "Slots"
+    },
+    {
+      "id": 1075,
+      "img": "https://img.et606.com/admin_official2J_2025_12_18_682c41427bcf93a366fd7683_82a59748dbf711f0b336b6eb838b56bc",
+      "img_34": "https://img.et606.com/admin_official2J_2026_7_23_682c41427bcf93a366fd7683_e2659e12866f11f199fcc2b3254655a6",
+      "img_named": "https://img.et606.com/admin_official2J_2025_12_18_682c41427bcf93a366fd7683_897afce8dbf711f09cb5b6eb838b56bc",
+      "name": "BLOOD OF THE FALLEN",
+      "type": "Slots"
+    },
+    {
+      "id": 1074,
+      "img": "https://img.et606.com/admin_official2J_2025_10_16_66739467e03412a5417bd2fc_15eeee9eaa5911f0aef796c97742ce3e",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_2bd82474c50b11f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_10_16_66739467e03412a5417bd2fc_1a98feb2aa5911f08ef396c97742ce3e",
+      "name": "DOOM BULLET",
+      "type": "Slots"
+    },
+    {
+      "id": 1073,
+      "img": "https://img.et606.com/admin_official2J_2025_8_19_66739467e03412a5417bd2fc_e59520467ccd11f0b5dd26d697eede04",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_58c6eaecc50b11f0ace8727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_01089690825611f09eb326d697eede04",
+      "name": "MAGIC DROP",
+      "type": "Slots"
+    },
+    {
+      "id": 1071,
+      "img": "https://img.et606.com/admin_official2J_2025_8_19_66739467e03412a5417bd2fc_77b414c47ccd11f08a42d6924533a76f",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_6caa9d7ec50b11f08396727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_0f0cf2f4825611f0a513d6924533a76f",
+      "name": "POWER OF KRAKEN",
+      "type": "Slots"
+    },
+    {
+      "id": 1070,
+      "img": "https://img.et606.com/admin_official2J_2025_9_8_66739467e03412a5417bd2fc_52923abe8c8511f08172bea50fb94611",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_43c27b5cc50b11f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_9_8_66739467e03412a5417bd2fc_573457648c8511f0806fbea50fb94611",
+      "name": "CASHPOWER MANIA",
+      "type": "Slots"
+    },
+    {
+      "id": 1069,
+      "img": "https://img.et606.com/admin_official2J_2025_7_1_66739467e03412a5417bd2fc_0244fbf8564a11f0bb114a518823d362",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_8ba06678c50b11f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_322a7de2825611f0b5dd26d697eede04",
+      "name": "CHEESE CLASH",
+      "type": "Slots"
+    },
+    {
+      "id": 1068,
+      "img": "https://img.et606.com/admin_official2J_2025_7_1_66739467e03412a5417bd2fc_c34ba174564711f0b89a560fd8db5ab4",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_94ca1bc2c50b11f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_4f730fa4825611f0b35d26d697eede04",
+      "name": "FORTUNE GONG",
+      "type": "Slots"
+    },
+    {
+      "id": 1064,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_da48c72e1e5911f0930a6e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_73e549b2c50c11f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_d6ab8c64825911f09eb326d697eede04",
+      "name": "X-PLOSIVE ROCK",
+      "type": "Slots"
+    },
+    {
+      "id": 1065,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_cded7c0e1e5911f0a3cf92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_69e62864c50c11f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_c9f49704825911f08a42d6924533a76f",
+      "name": "Y-PLOSIVE ROCK",
+      "type": "Slots"
+    },
+    {
+      "id": 1063,
+      "img": "https://img.et606.com/admin_official2J_2025_5_29_66739467e03412a5417bd2fc_47deaca83c6a11f08ef47e1ae31d7fc1",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_ba6c0688c50b11f095cce6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_1ee37576825711f09eb326d697eede04",
+      "name": "COSMIC BLITZ",
+      "type": "Slots"
+    },
+    {
+      "id": 1062,
+      "img": "https://img.et606.com/admin_official2J_2025_4_27_66739467e03412a5417bd2fc_a26555b2230d11f09d0b92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_03f79f74c50c11f095cce6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_22295906825911f09ac2d6924533a76f",
+      "name": "Fish On! Bass Hunter",
+      "type": "Slots"
+    },
+    {
+      "id": 1060,
+      "img": "https://img.et606.com/admin_official2J_2025_6_19_66739467e03412a5417bd2fc_dedb5bbe4cc411f088843aa33eaec13e",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_ed67ec82c50b11f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_650711a2825711f09eb326d697eede04",
+      "name": "Money Mania II",
+      "type": "Slots"
+    },
+    {
+      "id": 1057,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_61d58ee81e5a11f097e16e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_fa0a2990c50c11f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_e6f7189e825a11f0a193d6924533a76f",
+      "name": "BELL DEER",
+      "type": "Slots"
+    },
+    {
+      "id": 1055,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_f6351d961e5b11f097e16e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_40f8455cc50e11f0b6e2e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_6_17_66739467e03412a5417bd2fc_949cd8224b4b11f080fe3aa33eaec13e",
+      "name": "PUMPKIN PARTY",
+      "type": "Slots"
+    },
+    {
+      "id": 1053,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_41e54ebc1e5911f0a6686e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_17e2ffa6c50c11f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_42af6760825911f0a04526d697eede04",
+      "name": "SWEET BONANZA",
+      "type": "Slots"
+    },
+    {
+      "id": 1052,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_709fb2ba1e5911f097e16e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_2b000926c50c11f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_694e24e2825911f0bc03d6924533a76f",
+      "name": "STARLIGHT PRINCESS 1000",
+      "type": "Slots"
+    },
+    {
+      "id": 1050,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_52fe1a161e5a11f0a6686e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_ea534f04c50c11f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_b57cb3b4825a11f0b35d26d697eede04",
+      "name": "PIGGY BANKIN",
+      "type": "Slots"
+    },
+    {
+      "id": 1049,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_1bc278581e5a11f09d0b92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_bb3cecfcc50c11f0b6e2e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_7906d6bc825a11f0bc03d6924533a76f",
+      "name": "ORB OF GANESHA",
+      "type": "Slots"
+    },
+    {
+      "id": 1046,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_9ccd88b81e5d11f0a3cf92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_acdbd9d0c51011f08396727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_c672efb8825e11f0b74426d697eede04",
+      "name": "TREASURE OF AZTEC",
+      "type": "Slots"
+    },
+    {
+      "id": 1042,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_ae1d92ac1e5d11f097e16e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_b7ce9dbec51011f0b501e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_d8a4195a825e11f09eb326d697eede04",
+      "name": "JIN LOONG",
+      "type": "Slots"
+    },
+    {
+      "id": 1040,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_bd1e0b4c1e5d11f093876e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_c147413ec51011f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_e811084e825e11f0a9ad26d697eede04",
+      "name": "ORIENTAL RICHES",
+      "type": "Slots"
+    },
+    {
+      "id": 1038,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_d806cb881e5d11f09d0b92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_d46bb3b2c51011f0b808727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_09be03ca825f11f08cad26d697eede04",
+      "name": "ENDLESS TREASURE",
+      "type": "Slots"
+    },
+    {
+      "id": 1035,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_e9f7a8e41e5d11f09b5f92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_df2cf46ec51011f0b808727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_1c484e7e825f11f08a42d6924533a76f",
+      "name": "FAFAFA",
+      "type": "Slots"
+    },
+    {
+      "id": 1034,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_0146f0fe1e5e11f0b4816e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_e9353412c51011f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_2cc0ea5e825f11f0b74426d697eede04",
+      "name": "88 FORTUNES",
+      "type": "Slots"
+    },
+    {
+      "id": 1031,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_3c32a3b61e5e11f0884992807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_0afb4aa0c51111f095cce6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_5e5eaccc825f11f0b815d6924533a76f",
+      "name": "ROMA",
+      "type": "Slots"
+    },
+    {
+      "id": 1030,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_481598281e5e11f0a6686e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_16ac2888c51111f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_6fa276b2825f11f0962726d697eede04",
+      "name": "DRAGON & TIGER",
+      "type": "Slots"
+    },
+    {
+      "id": 1029,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_57e017a61e5e11f0b4816e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_1fa106c0c51111f0b6e2e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_80a403e0825f11f0b74426d697eede04",
+      "name": "MEDUSA UNLEASHED",
+      "type": "Slots"
+    },
+    {
+      "id": 1028,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_66e6b7321e5e11f0b4816e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_29476502c51111f0b808727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_9e862d20825f11f0a513d6924533a76f",
+      "name": "LEPRECHAUN'S COIN",
+      "type": "Slots"
+    },
+    {
+      "id": 1027,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_742f62041e5e11f0957792807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_328f751ec51111f08396727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_b1a06902825f11f09be3d6924533a76f",
+      "name": "FORTUNE DRAGON",
+      "type": "Slots"
+    },
+    {
+      "id": 1026,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_872eac5c1e5e11f0a6686e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_3d11a034c51111f095cce6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_bfe6cbd2825f11f0b815d6924533a76f",
+      "name": "FORTUNE BAMBOO PANDA",
+      "type": "Slots"
+    },
+    {
+      "id": 1025,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_94c76fe81e5e11f0b4816e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_4cdbfbd6c51111f08396727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_d14145d8825f11f09eb326d697eede04",
+      "name": "MR.FRANKENSTEIN",
+      "type": "Slots"
+    },
+    {
+      "id": 1024,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_a0f5dcc81e5e11f0a6686e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_5635c4d2c51111f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_e2e924ae825f11f0b35d26d697eede04",
+      "name": "JUNGLE TIGER",
+      "type": "Slots"
+    },
+    {
+      "id": 1022,
+      "img": "https://img.et606.com/admin_official2J_2026_4_8_682c41427bcf93a366fd7683_646c616232f511f1a17446f8f51a4a8e",
+      "img_34": "https://img.et606.com/admin_official2J_2026_4_8_682c41427bcf93a366fd7683_6ab832f832f511f1825c9a497f618a60",
+      "img_named": "https://img.et606.com/admin_official2J_2026_4_8_682c41427bcf93a366fd7683_6729803832f511f1a17446f8f51a4a8e",
+      "name": "HALLOWEEN",
+      "type": "Slots"
+    },
+    {
+      "id": 1020,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_c2db1fd81e5e11f093876e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_711a3cc4c51111f095cce6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_0fe3da94826011f0bc03d6924533a76f",
+      "name": "MERMAID'S DANCE",
+      "type": "Slots"
+    },
+    {
+      "id": 1019,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_cc84435c1e5e11f0a3cf92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_79bfc2a4c51111f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_1cd8154e826011f0a513d6924533a76f",
+      "name": "FRUIT MARY",
+      "type": "Slots"
+    },
+    {
+      "id": 1018,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_dbe316ac1e5e11f0a6686e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_8210c430c51111f0b501e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_297e7dba826011f09ac2d6924533a76f",
+      "name": "RAMPAGE BUFFALO",
+      "type": "Slots"
+    },
+    {
+      "id": 1017,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_e654d4901e5e11f0884992807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_8b4936fec51111f08396727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_3915e3f8826011f09ac2d6924533a76f",
+      "name": "ZEUS POWER",
+      "type": "Slots"
+    },
+    {
+      "id": 1016,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_f23dc7ee1e5e11f089276e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_949c80c6c51111f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_50034c68826011f0a9ad26d697eede04",
+      "name": "GOD OF FORTUNE",
+      "type": "Slots"
+    },
+    {
+      "id": 1012,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_fcb7a8481e5e11f0884992807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_9e46b3e4c51111f0b501e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_5e8c8d44826011f0b45ad6924533a76f",
+      "name": "PHOENIX",
+      "type": "Slots"
+    },
+    {
+      "id": 1011,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_0e55212a1e5f11f0957792807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_a7f97854c51111f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_6da167d2826011f0bc03d6924533a76f",
+      "name": "LAND OF GEMS",
+      "type": "Slots"
+    },
+    {
+      "id": 1010,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_176a35ac1e5f11f0a3cf92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_b2522eaec51111f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_7f9fee4a826011f08cad26d697eede04",
+      "name": "WILD VEGAS",
+      "type": "Slots"
+    },
+    {
+      "id": 1009,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_22f256981e5f11f093876e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_bc7aecfec51111f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_8e499a36826011f0a04526d697eede04",
+      "name": "FOOTBALL",
+      "type": "Slots"
+    },
+    {
+      "id": 1008,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_2e8ed9ae1e5f11f089276e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_c5e95e24c51111f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_9cbd71e6826011f0b815d6924533a76f",
+      "name": "BINGO LUCKY CLOVER",
+      "type": "Slots"
+    },
+    {
+      "id": 1007,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_faa588421e6111f0957792807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_cef33166c51111f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_aad1988e826011f0b74426d697eede04",
+      "name": "777 FRUIT",
+      "type": "Slots"
+    },
+    {
+      "id": 1006,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_386273fa1e5f11f0884992807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_d87ff8f4c51111f08396727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_b962e51a826011f0a04526d697eede04",
+      "name": "ELVES",
+      "type": "Slots"
+    },
+    {
+      "id": 1005,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_4ed6b2681e5f11f097e16e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_e1dce1e6c51111f0ace8727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_c616f2d8826011f0a513d6924533a76f",
+      "name": "GOD OF WEALTH",
+      "type": "Slots"
+    },
+    {
+      "id": 6017,
+      "img": "https://img.et606.com/admin_official2J_2026_2_10_682c41427bcf93a366fd7683_138d193e065a11f19f78929023ece56a",
+      "img_34": "https://img.et606.com/admin_official2J_2026_2_10_682c41427bcf93a366fd7683_d1c2316e065a11f1b438929023ece56a",
+      "img_named": "https://img.et606.com/admin_official2J_2026_2_10_682c41427bcf93a366fd7683_18bf46e8065a11f1b438929023ece56a",
+      "name": "INFERNO",
+      "type": "Crypto"
+    },
+    {
+      "id": 6019,
+      "img": "https://img.et606.com/admin_official2J_2026_6_11_682c41427bcf93a366fd7683_da07e950655911f1abcdae5b2187855c",
+      "img_34": "https://img.et606.com/admin_official2J_2026_6_11_682c41427bcf93a366fd7683_e418ea98655911f19b0366035a7d4ee8",
+      "img_named": "https://img.et606.com/admin_official2J_2026_6_11_682c41427bcf93a366fd7683_def9d504655911f19b0366035a7d4ee8",
+      "name": "CRICKET ROAD",
+      "type": "Crypto"
+    },
+    {
+      "id": 2041,
+      "img": "https://img.et606.com/admin_official2J_2026_9_11_682c41427bcf93a366fd7683_06ec7d96adc611f19241b2f9f327515a",
+      "img_34": "https://img.et606.com/admin_official2J_2026_9_11_682c41427bcf93a366fd7683_47cd8eaeadc611f18594b2f9f327515a",
+      "img_named": "https://img.et606.com/admin_official2J_2026_9_11_682c41427bcf93a366fd7683_0eb009a8adc611f1ab13b63b4d068c65",
+      "name": "JAVLIN JEET",
+      "type": "Crypto"
+    },
+    {
+      "id": 1098,
+      "img": "https://img.et606.com/admin_official2J_2026_9_4_682c41427bcf93a366fd7683_755ac9e0a82111f1903bb63b4d068c65",
+      "img_34": "https://img.et606.com/admin_official2J_2026_9_4_682c41427bcf93a366fd7683_81f61ff6a82111f18fcbb2f9f327515a",
+      "img_named": "https://img.et606.com/admin_official2J_2026_9_4_682c41427bcf93a366fd7683_7b885d5aa82111f191dbb63b4d068c65",
+      "name": "FORTUNE TIGER",
+      "type": "Slots"
+    },
+    {
+      "id": 1099,
+      "img": "https://img.et606.com/admin_official2J_2026_9_4_682c41427bcf93a366fd7683_6d0e5268a83d11f191dbb63b4d068c65",
+      "img_34": "https://img.et606.com/admin_official2J_2026_9_4_682c41427bcf93a366fd7683_7a2316f0a83d11f19a19b2f9f327515a",
+      "img_named": "https://img.et606.com/admin_official2J_2026_9_4_682c41427bcf93a366fd7683_74326be2a83d11f191dbb63b4d068c65",
+      "name": "FORTUNE OX",
+      "type": "Slots"
+    },
+    {
+      "id": 2040,
+      "img": "https://img.et606.com/admin_official2J_2026_7_29_682c41427bcf93a366fd7683_e8edfd7c8b1211f19e82627594bad52e",
+      "img_34": "https://img.et606.com/admin_official2J_2026_7_29_682c41427bcf93a366fd7683_f2d79b908b1211f1b32886ed51c4c26b",
+      "img_named": "https://img.et606.com/admin_official2J_2026_7_29_682c41427bcf93a366fd7683_edb808528b1211f18d65627594bad52e",
+      "name": "TURBO CASH",
+      "type": "Crypto"
+    },
+    {
+      "id": 6016,
+      "img": "https://img.et606.com/admin_official2J_2025_12_8_682c41427bcf93a366fd7683_99ef0e90d3f811f09d82ca5a18ed815d",
+      "img_34": "https://img.et606.com/admin_official2J_2026_7_23_682c41427bcf93a366fd7683_307c247a867211f199fcc2b3254655a6",
+      "img_named": "https://img.et606.com/admin_official2J_2025_12_8_682c41427bcf93a366fd7683_a1a278ded3f811f08960ca5a18ed815d",
+      "name": "VORTEX",
+      "type": "Crypto"
+    },
+    {
+      "id": 6018,
+      "img": "https://img.et606.com/admin_official2J_2026_3_11_682c41427bcf93a366fd7683_8f2417801d2211f1a4d6deba417842f1",
+      "img_34": "https://img.et606.com/admin_official2J_2026_7_23_682c41427bcf93a366fd7683_1e36b838866e11f1b66ac2b3254655a6",
+      "img_named": "https://img.et606.com/admin_official2J_2026_3_11_682c41427bcf93a366fd7683_92ab297a1d2211f1a4d6deba417842f1",
+      "name": "CHICKEN ROAD 2",
+      "type": "Crypto"
+    },
+    {
+      "id": 2037,
+      "img": "https://img.et606.com/admin_official2J_2026_3_23_682c41427bcf93a366fd7683_47ff9868267b11f197a7e29ec42e4df5",
+      "img_34": "https://img.et606.com/admin_official2J_2026_7_23_682c41427bcf93a366fd7683_7d3ccf90866c11f1a805861d6edc2c56",
+      "img_named": "https://img.et606.com/admin_official2J_2026_3_23_682c41427bcf93a366fd7683_4b73cc9e267b11f1a06786bcb971bb01",
+      "name": "LUCKY JET",
+      "type": "Crypto"
+    },
+    {
+      "id": 6020,
+      "img": "https://img.et606.com/admin_official2J_2026_4_30_682c41427bcf93a366fd7683_ad3eb236443511f1a1ddae4c57dd315c",
+      "img_34": "https://img.et606.com/admin_official2J_2026_4_30_682c41427bcf93a366fd7683_b6b6f9a4443511f1a1ddae4c57dd315c",
+      "img_named": "https://img.et606.com/admin_official2J_2026_4_30_682c41427bcf93a366fd7683_b1938c8a443511f1bf871e8fd71d811e",
+      "name": "TOWER RUSH",
+      "type": "Crypto"
+    },
+    {
+      "id": 2038,
+      "img": "https://img.et606.com/admin_official2J_2026_5_14_682c41427bcf93a366fd7683_21e54ca64f7d11f1900972ef87ccf5aa",
+      "img_34": "https://img.et606.com/admin_official2J_2026_5_14_682c41427bcf93a366fd7683_564b65fc4f7d11f1a41b7a402500242e",
+      "img_named": "https://img.et606.com/admin_official2J_2026_5_14_682c41427bcf93a366fd7683_27cee26c4f7d11f1a5227a402500242e",
+      "name": "DRAGON B TIGER",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 2034,
+      "img": "https://img.et606.com/admin_official2J_2025_6_3_66739467e03412a5417bd2fc_d5129454403e11f0babf5afbaf09b2fa",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_a09de352c50b11f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_7e303ea2825611f0bc03d6924533a76f",
+      "name": "CRICKET",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 6015,
+      "img": "https://img.et606.com/admin_official2J_2025_7_31_66739467e03412a5417bd2fc_fcfbf6106dd711f0a191b6c491620a61",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_77caf1b8c50b11f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_1dff1ef4825611f08a42d6924533a76f",
+      "name": "CHICKEN RUN",
+      "type": "Crypto"
+    },
+    {
+      "id": 1041,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_cfdf79481e5b11f0a6686e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_1d1d82d2c50e11f0ace8727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_98170980825c11f0a193d6924533a76f",
+      "name": "CLEOPATRA'S FLAME",
+      "type": "Slots"
+    },
+    {
+      "id": 2007,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_aa7b06a41e5b11f09d0b92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_03328890c50e11f08396727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_763098d6825c11f0bc03d6924533a76f",
+      "name": "THREE DICE",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 2032,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_442c9cd21e5b11f0b4816e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_b4ad117cc50d11f08396727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_0097a308825c11f09eb326d697eede04",
+      "name": "DIRECTION BOUNTY",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 3015,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_f255d8c41e5a11f09d0b92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_5510aa8ac50d11f0b6e2e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_8062791a825b11f09eb326d697eede04",
+      "name": "TEXAS HOLD'EM",
+      "type": "Table"
+    },
+    {
+      "id": 6014,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_471f03ea1e5a11f09d0b92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_df04a06cc50c11f08396727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_a7d5d1be825a11f08a42d6924533a76f",
+      "name": "Snakes & Ladders",
+      "type": "Crypto"
+    },
+    {
+      "id": 6000,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_87d689461e5d11f0b4816e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_98456608c51011f08396727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_a5c82c7e825e11f0b5dd26d697eede04",
+      "name": "PLINKO",
+      "type": "Crypto"
+    },
+    {
+      "id": 2017,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_769902f81e5d11f097e16e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_8eb25ca4c51011f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_93946a72825e11f0a513d6924533a76f",
+      "name": "HORSE RACING",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 3005,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_664a84e41e5d11f097e16e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_8411fc46c51011f08396727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_8065d76a825e11f0b5dd26d697eede04",
+      "name": "CALL BREAK",
+      "type": "Table"
+    },
+    {
+      "id": 2000,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_57d8545e1e5d11f09d0b92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_18_682c41427bcf93a366fd7683_620d9392c46311f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_6cec82ce825e11f0b5dd26d697eede04",
+      "name": "DRAGON TIGER",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 2001,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_47bcdca21e5d11f0884992807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_6e6f736ec51011f095cce6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_5d62d6dc825e11f0b5dd26d697eede04",
+      "name": "RED VS BLACK",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 2004,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_3a32ef361e5d11f097e16e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_65081b82c51011f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_4c6a180e825e11f0bc03d6924533a76f",
+      "name": "CRASH",
+      "type": "Crypto"
+    },
+    {
+      "id": 2005,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_2c7c68ae1e5d11f09b5f92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_53b8a4c8c51011f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_3b474d6c825e11f0b35d26d697eede04",
+      "name": "BEST OF FIVE",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 2006,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_1c298dce1e5d11f09b5f92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_3d0b6dfac51011f0b808727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_29e1ad7e825e11f08cad26d697eede04",
+      "name": "BEST CLUB",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 4000,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_0cf7ffc01e5d11f0a6686e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_31bfa876c51011f0b808727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_197a8942825e11f0a9ad26d697eede04",
+      "name": "FISHING",
+      "type": "Fish"
+    },
+    {
+      "id": 2011,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_f3f1b5341e5c11f0884992807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_2844cd26c51011f095cce6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_067633aa825e11f0b35d26d697eede04",
+      "name": "ROULETTE",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 2014,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_e11fc5f41e5c11f0a6686e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_1f7c05d8c51011f08396727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_eeabea44825d11f0a9ad26d697eede04",
+      "name": "SIC BO",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 2022,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_c91e2ad61e5c11f0884992807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_16479536c51011f0b808727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_d429e4d2825d11f0b815d6924533a76f",
+      "name": "BACCARAT",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 2024,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_bdd32cb21e5c11f0b4816e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_0d187516c51011f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_ba6a2e3a825d11f0b45ad6924533a76f",
+      "name": "SABONG",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 2025,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_b1b618d61e5c11f0a6686e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_01ba19e0c51011f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_a9400d6e825d11f09ac2d6924533a76f",
+      "name": "CAR ROULETTE",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 2029,
+      "img": "https://img.et606.com/admin_official2J_2025_7_29_66739467e03412a5417bd2fc_00569e7e6c2411f0bdac6e2b3c679350",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_df5741a2c50f11f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_8413f672825d11f0a193d6924533a76f",
+      "name": "TOSS A COIN",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 2030,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_87a3725a1e5c11f0884992807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_d35ebba0c50f11f08396727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_7236dde8825d11f09ac2d6924533a76f",
+      "name": "MYTHICAL ANIMALS",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 2031,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_757aaf441e5c11f097e16e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_c976a774c50f11f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_6243c16c825d11f0a193d6924533a76f",
+      "name": "ZOO ROULETTE",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 6001,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_6634c3ee1e5c11f097e16e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_bcb20290c50f11f0b6e2e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_4f6db0b6825d11f08cad26d697eede04",
+      "name": "MINES",
+      "type": "Crypto"
+    },
+    {
+      "id": 6006,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_580c40a81e5c11f0957792807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_7d869608c50f11f0b808727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_4085d998825d11f0b74426d697eede04",
+      "name": "LIMBO",
+      "type": "Crypto"
+    },
+    {
+      "id": 6008,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_483855ae1e5c11f0a3cf92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_8ae9bde4c50e11f0b6e2e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_32e21a0e825d11f0b74426d697eede04",
+      "name": "DICE",
+      "type": "Crypto"
+    },
+    {
+      "id": 6011,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_3dccf2821e5c11f09b5f92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_7bebfa96c50e11f0b501e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_20560080825d11f0962726d697eede04",
+      "name": "MINES PLUS",
+      "type": "Crypto"
+    },
+    {
+      "id": 1043,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_231c65da1e5c11f097e16e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_609efd7ec50e11f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_f990848e825c11f0b74426d697eede04",
+      "name": "GOLD MANIA",
+      "type": "Slots"
+    },
+    {
+      "id": 2033,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_0f3bb57a1e5c11f0957792807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_540afa5ec50e11f095cce6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_ea22271e825c11f08cad26d697eede04",
+      "name": "CRAZY WIN",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 6013,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_006474381e5c11f0a3cf92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_4b901698c50e11f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_dcc65996825c11f0b5dd26d697eede04",
+      "name": "HILO",
+      "type": "Crypto"
+    },
+    {
+      "id": 3010,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_ea5024f81e5b11f09b5f92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_35c9d9acc50e11f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_bb74a6ee825c11f08a42d6924533a76f",
+      "name": "DOMINO QIUQIU",
+      "type": "Table"
+    },
+    {
+      "id": 1045,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_dc4556301e5b11f09b5f92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_2a8ea324c50e11f0b808727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_a9433a1c825c11f0b35d26d697eede04",
+      "name": "HUFF N PUFF",
+      "type": "Slots"
+    },
+    {
+      "id": 2003,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_c15cb0021e5b11f09d0b92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_126b6b42c50e11f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_8a2f3f54825c11f0a193d6924533a76f",
+      "name": "7 UP DOWN",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 2009,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_9ccc0a9e1e5b11f09d0b92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_f78167bec50d11f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_651e1500825c11f08cad26d697eede04",
+      "name": "JHANDI MUNDA",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 2018,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_8ca24c961e5b11f09b5f92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_de78a458c50d11f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_5201b97c825c11f0b74426d697eede04",
+      "name": "LUCKY LOTTERY",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 2020,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_823d14981e5b11f09d0b92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_d2568f28c50d11f0b501e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_3b7b06e0825c11f0b815d6924533a76f",
+      "name": "HOO HEY HOW",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 2023,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_6de068601e5b11f0a6686e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_c7fee89ac50d11f0b501e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_22ec8d06825c11f0b35d26d697eede04",
+      "name": "TH SICBO",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 2028,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_56bb869c1e5b11f09d0b92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_bdff67cac50d11f0b6e2e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_112c8a62825c11f0a04526d697eede04",
+      "name": "COLOR GAME",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 3000,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_38de09061e5b11f089276e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_a8d034a6c50d11f0b6e2e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_f0679902825b11f0a193d6924533a76f",
+      "name": "POINT RUMMY",
+      "type": "Table"
+    },
+    {
+      "id": 3001,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_2d1822c81e5b11f0a3cf92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_9c87d0aac50d11f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_e1525d26825b11f09eb326d697eede04",
+      "name": "TEEN PATTI",
+      "type": "Table"
+    },
+    {
+      "id": 3002,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_21a594e81e5b11f0a3cf92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_8dc7f5eac50d11f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_cd80dca0825b11f0a193d6924533a76f",
+      "name": "TRUCO PAULISTA",
+      "type": "Table"
+    },
+    {
+      "id": 3007,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_15aff6d81e5b11f0b4816e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_835e8a2ec50d11f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_b9c34fb8825b11f0962726d697eede04",
+      "name": "BLACK JACK",
+      "type": "Table"
+    },
+    {
+      "id": 3008,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_08d69c501e5b11f089276e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_77a05a14c50d11f0b501e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_a7fcb9c2825b11f08a42d6924533a76f",
+      "name": "DOMINO GAPLE",
+      "type": "Table"
+    },
+    {
+      "id": 3011,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_fcc437f61e5a11f0a6686e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_6c6c7ef2c50d11f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_98370eac825b11f0a193d6924533a76f",
+      "name": "QUICK LUDO",
+      "type": "Table"
+    },
+    {
+      "id": 3016,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_e4d8f6401e5a11f0930a6e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_491efa9cc50d11f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_6a52e0ce825b11f0b35d26d697eede04",
+      "name": "BIG TWO",
+      "type": "Table"
+    },
+    {
+      "id": 3018,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_d72a5a021e5a11f0a6686e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_3d6816cac50d11f0ace8727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_4a6cb532825b11f0a513d6924533a76f",
+      "name": "MAUBINH",
+      "type": "Table"
+    },
+    {
+      "id": 3021,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_cb4ddf7e1e5a11f0a3cf92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_2ed4fca4c50d11f095cce6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_3b311036825b11f0b45ad6924533a76f",
+      "name": "TONGITS",
+      "type": "Table"
+    },
+    {
+      "id": 3025,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_b89074be1e5a11f0a6686e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_218e13f0c50d11f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_1ea58884825b11f0a04526d697eede04",
+      "name": "DUMMY",
+      "type": "Table"
+    },
+    {
+      "id": 3030,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_9224eb5c1e5a11f0957792807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_1670f15ec50d11f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_07ee1d40825b11f0b5dd26d697eede04",
+      "name": "CRAZY LUDO",
+      "type": "Table"
+    },
+    {
+      "id": 3031,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_74b6c9dc1e5a11f0a6686e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_054cadf0c50d11f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_f8247f9e825a11f08cad26d697eede04",
+      "name": "ALLIN POKER",
+      "type": "Table"
+    },
+    {
+      "id": 2008,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_3c2675fe1e5a11f09d0b92807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_d4e2944ac50c11f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_977d2e8e825a11f0b74426d697eede04",
+      "name": "ANDAR BAHAR",
+      "type": "Multiplayer"
+    },
+    {
+      "id": 3022,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_2ab0f4ac1e5a11f0930a6e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_c63ac41cc50c11f08396727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_88fe18a0825a11f0a9ad26d697eede04",
+      "name": "POKDENG",
+      "type": "Table"
+    },
+    {
+      "id": 3013,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_044aaf6a1e5a11f0b4816e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_a1f531c8c50c11f090ad727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_5358fa08825a11f0a513d6924533a76f",
+      "name": "REMI",
+      "type": "Table"
+    },
+    {
+      "id": 3009,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_f7b2a12c1e5911f0957792807d378477",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_96ee8f0ec50c11f0ace8727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_411e8eac825a11f0a513d6924533a76f",
+      "name": "POOL RUMMY",
+      "type": "Table"
+    },
+    {
+      "id": 3032,
+      "img": "https://img.et606.com/admin_official2J_2025_4_21_66739467e03412a5417bd2fc_e54192be1e5911f0b4816e91d8f57203",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_8624217ac50c11f080a7e6631253e8b8",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_2da6b426825a11f0a513d6924533a76f",
+      "name": "ANDAR VS BAHAR",
+      "type": "Table"
+    },
+    {
+      "id": 2035,
+      "img": "https://img.et606.com/admin_official2J_2025_7_31_66739467e03412a5417bd2fc_1fed26186dd711f089a2b6c491620a61",
+      "img_34": "https://img.et606.com/admin_official2J_2025_11_19_682c41427bcf93a366fd7683_828d0c08c50b11f0ace8727168f30928",
+      "img_named": "https://img.et606.com/admin_official2J_2025_8_26_66739467e03412a5417bd2fc_41167b58825611f09eb326d697eede04",
+      "name": "COLOR PREDICTION",
+      "type": "Multiplayer"
+    }
+  ]
+}

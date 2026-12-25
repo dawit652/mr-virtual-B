@@ -1,0 +1,1255 @@
+{
+  "site": "behulusport.com",
+  "brand": "B Bet",
+  "base": "https://behulusport.com",
+  "api_root": "/tg/api",
+  "discovered": "2026-12-25",
+  "method": "read from the site's own JS and anonymous GETs, then signed-in GETs of every in-house read endpoint and one launch call per provider game; no bets",
+  "sources": {
+    "index.html": "Last-Modified 2026-12-24",
+    "football-v2.js": "bb1_bs4_bt3",
+    "fv2-pro.js": "s524",
+    "s522-fk.js": "1",
+    "new-keno.js": "s231",
+    "keno1.html": "s463",
+    "bingo": "/tg/bingo (s552..s930)",
+    "2j-lobby.js": "s262_bt3"
+  },
+  "auth": {
+    "unauthorized_response": {
+      "status": 401,
+      "body": {
+        "error": "unauthorized"
+      }
+    },
+    "telegram": "initData = Telegram.WebApp.initData; GET ?initData=..., POST JSON field \"initData\"",
+    "browser": "POST /tg/api/web-login {initData:\"\", phone, password} sets a session cookie; later calls send initData= empty plus the cookie",
+    "account": "GET /tg/api/auth/status -> {masked_phone, verified}; every game state also returns the player's balance and bonus_balance"
+  },
+  "games": [
+    {
+      "id": "fast-keno",
+      "lobby_name": "Fast Keno",
+      "kind": "shared-round",
+      "opens": "openFastKeno() / s522-fk.js",
+      "rules": {
+        "pool": 80,
+        "drawn": 20,
+        "spots": [
+          1,
+          10
+        ]
+      },
+      "poll_ms": 1500,
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/tg/api/fast-keno/state",
+          "query": [
+            "initData"
+          ],
+          "auth": true,
+          "fields": [
+            "round.round_id",
+            "round.status (betting|resolved)",
+            "round.seconds_left",
+            "round.drawn[20]",
+            "round.all_bets_count",
+            "round.my_bets",
+            "paytable{spots:{hits:multiplier}}",
+            "hot_cold{hot[8],cold[8]}",
+            "freq_all{1..80}",
+            "pool_size",
+            "min_stake",
+            "max_stake",
+            "min_spots",
+            "max_spots",
+            "balance",
+            "bonus_balance"
+          ]
+        },
+        {
+          "method": "GET",
+          "path": "/tg/api/fast-keno/history",
+          "query": [
+            "initData"
+          ],
+          "auth": true,
+          "fields": [
+            "history[20].round_id",
+            "history[].drawn[20]",
+            "history[].closed_at (ISO UTC)"
+          ]
+        },
+        {
+          "method": "GET",
+          "path": "/tg/api/fast-keno/my-results",
+          "query": [
+            "initData"
+          ],
+          "auth": true
+        },
+        {
+          "method": "GET",
+          "path": "/tg/api/fast-keno/recent-bets",
+          "query": [
+            "initData"
+          ],
+          "auth": true,
+          "fields": [
+            "items[]",
+            "items[].mine"
+          ]
+        },
+        {
+          "method": "GET",
+          "path": "/tg/api/fast-keno/round-bets",
+          "query": [
+            "initData"
+          ],
+          "auth": true,
+          "note": "masked live bet list"
+        },
+        {
+          "method": "POST",
+          "path": "/tg/api/fast-keno/bet",
+          "auth": true,
+          "body": [
+            "initData",
+            "spots",
+            "stake"
+          ]
+        }
+      ],
+      "round_seconds": 76,
+      "live_config": {
+        "paytable": {
+          "1": {
+            "1": 3.5
+          },
+          "2": {
+            "2": 9
+          },
+          "3": {
+            "2": 1.5,
+            "3": 25
+          },
+          "4": {
+            "2": 1,
+            "3": 5,
+            "4": 50
+          },
+          "5": {
+            "3": 3,
+            "4": 20,
+            "5": 100
+          },
+          "6": {
+            "3": 1.5,
+            "4": 8,
+            "5": 40,
+            "6": 200
+          },
+          "7": {
+            "3": 1,
+            "4": 4,
+            "5": 15,
+            "6": 80,
+            "7": 400
+          },
+          "8": {
+            "4": 2,
+            "5": 10,
+            "6": 40,
+            "7": 150,
+            "8": 800
+          },
+          "9": {
+            "4": 1.5,
+            "5": 5,
+            "6": 20,
+            "7": 80,
+            "8": 300,
+            "9": 1500
+          },
+          "10": {
+            "5": 3,
+            "6": 10,
+            "7": 40,
+            "8": 150,
+            "9": 500,
+            "10": 3000
+          }
+        },
+        "top_multiplier": 3000
+      },
+      "verified_live": true
+    },
+    {
+      "id": "new-keno",
+      "lobby_name": "Keno",
+      "kind": "shared-round",
+      "opens": "openKeno1Overlay() -> iframe /tg/static/keno1.html#initData=...; also #page-new-keno (new-keno.js)",
+      "rules": {
+        "side_bets": {
+          "evens": "more even than odd numbers",
+          "odd": "more odd than even numbers",
+          "heads": "more numbers from 1-40",
+          "tails": "more numbers from 41-80",
+          "split_10_10": "neither side of that pair wins"
+        },
+        "multi_draw": "repeatCount"
+      },
+      "poll_ms": 1000,
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/tg/api/new-keno/state",
+          "query": [
+            "initData"
+          ],
+          "auth": true,
+          "fields": [
+            "round.round_id",
+            "round.status (betting|drawing|resolved)",
+            "round.seconds_left",
+            "round.drawn[20]",
+            "round.side_result[]",
+            "round.my_bets",
+            "paytable",
+            "side_mult",
+            "hot_cold",
+            "freq_all",
+            "pool_size",
+            "min_stake",
+            "max_stake",
+            "min_spots",
+            "max_spots",
+            "balance"
+          ]
+        },
+        {
+          "method": "GET",
+          "path": "/tg/api/new-keno/history",
+          "query": [
+            "initData"
+          ],
+          "auth": true,
+          "fields": [
+            "history[20].round_id",
+            "history[].drawn[20]",
+            "history[].drawn_at (ISO UTC)"
+          ]
+        },
+        {
+          "method": "GET",
+          "path": "/tg/api/new-keno/tickets",
+          "query": [
+            "initData"
+          ],
+          "auth": true,
+          "fields": [
+            "tickets[].round_id",
+            "tickets[].spots",
+            "tickets[].sides",
+            "tickets[].hits",
+            "tickets[].stake",
+            "tickets[].payout",
+            "tickets[].result"
+          ]
+        },
+        {
+          "method": "POST",
+          "path": "/tg/api/new-keno/bet",
+          "auth": true,
+          "body": [
+            "initData",
+            "spots",
+            "sides",
+            "stake",
+            "repeatCount"
+          ]
+        }
+      ],
+      "round_seconds": 109,
+      "live_config": {
+        "paytable": {
+          "1": {
+            "1": 3.8
+          },
+          "2": {
+            "1": 1,
+            "2": 5
+          },
+          "3": {
+            "2": 2,
+            "3": 35
+          },
+          "4": {
+            "2": 1,
+            "3": 5,
+            "4": 100
+          },
+          "5": {
+            "3": 2,
+            "4": 15,
+            "5": 300
+          },
+          "6": {
+            "3": 1,
+            "4": 5,
+            "5": 70,
+            "6": 1800
+          },
+          "7": {
+            "3": 1,
+            "4": 3,
+            "5": 20,
+            "6": 100,
+            "7": 2000
+          },
+          "8": {
+            "4": 2,
+            "5": 10,
+            "6": 50,
+            "7": 500,
+            "8": 10000
+          },
+          "9": {
+            "4": 1,
+            "5": 5,
+            "6": 25,
+            "7": 200,
+            "8": 2500,
+            "9": 10000
+          },
+          "10": {
+            "5": 5,
+            "6": 20,
+            "7": 80,
+            "8": 500,
+            "9": 5000,
+            "10": 10000
+          }
+        },
+        "top_multiplier": 10000,
+        "side_mult": {
+          "heads": 1.7,
+          "tails": 1.7,
+          "evens": 1.7,
+          "odd": 1.7
+        }
+      },
+      "verified_live": true
+    },
+    {
+      "id": "keno",
+      "lobby_name": "Quick Keno",
+      "kind": "shared-round",
+      "opens": "showPage('keno') in index.html",
+      "poll_ms": 1500,
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/tg/api/keno/state",
+          "query": [
+            "initData"
+          ],
+          "auth": true,
+          "fields": [
+            "round.round_id",
+            "round.status",
+            "round.seconds_left",
+            "round.all_bets_count",
+            "round.my_bets",
+            "paytable",
+            "hot_cold",
+            "pool_size",
+            "min_stake",
+            "max_stake",
+            "min_spots",
+            "max_spots",
+            "balance",
+            "bonus_balance"
+          ]
+        },
+        {
+          "method": "GET",
+          "path": "/tg/api/keno/history",
+          "query": [
+            "initData"
+          ],
+          "auth": true,
+          "fields": [
+            "history[20].round_id",
+            "history[].drawn[20]",
+            "history[].closed_at (ISO UTC)"
+          ]
+        },
+        {
+          "method": "GET",
+          "path": "/tg/api/keno/my-results",
+          "query": [
+            "initData"
+          ],
+          "auth": true,
+          "fields": [
+            "results[]",
+            "total_tickets"
+          ]
+        },
+        {
+          "method": "POST",
+          "path": "/tg/api/keno/bet",
+          "auth": true,
+          "body": [
+            "initData",
+            "spots",
+            "stake"
+          ]
+        }
+      ],
+      "round_seconds": 60,
+      "live_config": {
+        "paytable": "same as fast-keno",
+        "top_multiplier": 3000
+      },
+      "verified_live": true
+    },
+    {
+      "id": "coin",
+      "lobby_name": "Head or Tail",
+      "kind": "shared-round",
+      "opens": "showPage('game-play')",
+      "rules": {
+        "coins": 6,
+        "pick_values": [
+          "HEAD",
+          "TAIL"
+        ],
+        "odds": {
+          "1": 1.9,
+          "2": 3.7,
+          "3": 7.5,
+          "4": 15,
+          "5": 30,
+          "6": 60
+        }
+      },
+      "poll_ms": 1500,
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/tg/api/state",
+          "query": [
+            "initData"
+          ],
+          "auth": true,
+          "fields": [
+            "round.round_id",
+            "round.status (betting|closed|resolved)",
+            "round.seconds_left",
+            "round.coins[6] (HEAD|TAIL once resolved)",
+            "odds",
+            "recent_bets",
+            "balance",
+            "bonus_balance"
+          ]
+        },
+        {
+          "method": "POST",
+          "path": "/tg/api/bet",
+          "auth": true,
+          "body": [
+            "initData",
+            "picks",
+            "stake"
+          ],
+          "returns": [
+            "potential_win",
+            "odds",
+            "round",
+            "balance"
+          ]
+        }
+      ],
+      "verified_live": true,
+      "round_seconds": 95
+    },
+    {
+      "id": "aviator",
+      "lobby_name": "Aviator",
+      "kind": "shared-round",
+      "note": "when 2J is enabled for a player, Aviator opens 2J's Aviator instead",
+      "poll_ms": 250,
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/tg/api/aviator/state",
+          "query": [
+            "initData"
+          ],
+          "auth": true,
+          "fields": [
+            "round.round_id",
+            "round.status (betting|flying|crashed)",
+            "round.seconds_left",
+            "round.live_bets[]",
+            "round.total_bets",
+            "round.my_bets{1,2}",
+            "history[10] (last crash multipliers, oldest first; while round M is betting or flying, the last entry is round M-1)",
+            "balance",
+            "bonus_balance"
+          ]
+        },
+        {
+          "method": "POST",
+          "path": "/tg/api/aviator/bet",
+          "auth": true,
+          "body": [
+            "initData",
+            "stake",
+            "bet_slot",
+            "auto_cashout"
+          ]
+        },
+        {
+          "method": "POST",
+          "path": "/tg/api/aviator/cashout",
+          "auth": true,
+          "body": [
+            "initData",
+            "bet_slot"
+          ],
+          "returns": [
+            "multiplier",
+            "payout"
+          ]
+        }
+      ],
+      "verified_live": true,
+      "round_seconds_typical": [
+        11,
+        22
+      ],
+      "round_seconds_note": "longer when the multiplier climbs high: a 252.10x round lasted 38 s"
+    },
+    {
+      "id": "spin",
+      "lobby_name": "Spin",
+      "kind": "instant",
+      "poll_ms": 5000,
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/tg/api/spin/state",
+          "query": [
+            "initData"
+          ],
+          "auth": true,
+          "fields": [
+            "segments[8]{multiplier,weight}",
+            "min_stake",
+            "max_stake",
+            "balance",
+            "bonus_balance"
+          ]
+        },
+        {
+          "method": "POST",
+          "path": "/tg/api/spin/play",
+          "auth": true,
+          "body": [
+            "initData",
+            "stake"
+          ],
+          "returns": [
+            "segment_index",
+            "multiplier",
+            "payout",
+            "balance"
+          ]
+        }
+      ],
+      "live_config": {
+        "segments": [
+          [
+            0,
+            490
+          ],
+          [
+            1.2,
+            240
+          ],
+          [
+            1.5,
+            140
+          ],
+          [
+            2,
+            70
+          ],
+          [
+            3,
+            35
+          ],
+          [
+            5,
+            18
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            25,
+            2
+          ]
+        ],
+        "segments_format": "[multiplier, weight] (weights out of 1000)",
+        "rtp": 0.933
+      },
+      "verified_live": true
+    },
+    {
+      "id": "dice",
+      "lobby_name": "Dice",
+      "kind": "instant",
+      "poll_ms": 5000,
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/tg/api/dice/state",
+          "query": [
+            "initData"
+          ],
+          "auth": true,
+          "fields": [
+            "min_target",
+            "max_target",
+            "min_stake",
+            "max_stake",
+            "balance",
+            "bonus_balance"
+          ]
+        },
+        {
+          "method": "POST",
+          "path": "/tg/api/dice/roll",
+          "auth": true,
+          "body": [
+            "initData",
+            "stake",
+            "target",
+            "direction"
+          ],
+          "returns": [
+            "roll",
+            "won",
+            "multiplier",
+            "payout",
+            "balance"
+          ]
+        }
+      ],
+      "live_config": {
+        "min_target": 2,
+        "max_target": 98
+      },
+      "verified_live": true
+    },
+    {
+      "id": "slot",
+      "lobby_name": "Slots",
+      "kind": "instant",
+      "poll_ms": 5000,
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/tg/api/slot/state",
+          "query": [
+            "initData"
+          ],
+          "auth": true,
+          "fields": [
+            "payouts{any_pair,three_of_a_kind}",
+            "recent_spins",
+            "min_stake",
+            "max_stake",
+            "balance",
+            "bonus_balance"
+          ]
+        },
+        {
+          "method": "POST",
+          "path": "/tg/api/slot/spin",
+          "auth": true,
+          "body": [
+            "initData",
+            "stake"
+          ],
+          "returns": [
+            "reels",
+            "outcome",
+            "payout",
+            "balance"
+          ]
+        }
+      ],
+      "live_config": {
+        "payouts": {
+          "any_pair": 0.2,
+          "three_of_a_kind": {
+            "7️⃣": 100,
+            "BAR": 25,
+            "⭐": 8,
+            "🔔": 3,
+            "🍉": 1.5,
+            "🍋": 0.9,
+            "🍒": 0.6
+          }
+        }
+      },
+      "verified_live": true
+    },
+    {
+      "id": "roulette",
+      "lobby_name": "Roulette",
+      "kind": "instant",
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/tg/api/roulette/state",
+          "query": [
+            "initData"
+          ],
+          "auth": true,
+          "fields": [
+            "payouts",
+            "wheel_order[37]",
+            "recent_numbers",
+            "hot",
+            "cold",
+            "colors_last_200",
+            "dozens_last_200",
+            "min_stake",
+            "max_stake",
+            "balance",
+            "bonus_balance"
+          ]
+        },
+        {
+          "method": "POST",
+          "path": "/tg/api/roulette/spin",
+          "auth": true,
+          "body": [
+            "initData",
+            "bets"
+          ],
+          "returns": [
+            "winning_number",
+            "total_payout",
+            "balance"
+          ]
+        }
+      ],
+      "live_config": {
+        "wheel": "European (37 numbers)",
+        "payouts": {
+          "straight": 36,
+          "split": 18,
+          "street": 12,
+          "corner": 9,
+          "first_four": 9,
+          "six_line": 6,
+          "dozen": 3,
+          "column": 3,
+          "red": 2,
+          "black": 2,
+          "odd": 2,
+          "even": 2,
+          "low": 2,
+          "high": 2
+        }
+      },
+      "verified_live": true
+    },
+    {
+      "id": "poker",
+      "lobby_name": "Poker",
+      "kind": "instant",
+      "poll_ms": 8000,
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/tg/api/poker/state",
+          "query": [
+            "initData"
+          ],
+          "auth": true,
+          "fields": [
+            "paytable[9][name,multiplier]",
+            "current_hand",
+            "stake",
+            "min_stake",
+            "max_stake",
+            "balance",
+            "bonus_balance"
+          ]
+        },
+        {
+          "method": "POST",
+          "path": "/tg/api/poker/deal",
+          "auth": true,
+          "body": [
+            "initData",
+            "stake"
+          ],
+          "returns": [
+            "hand",
+            "balance"
+          ]
+        },
+        {
+          "method": "POST",
+          "path": "/tg/api/poker/draw",
+          "auth": true,
+          "body": [
+            "initData",
+            "hold"
+          ],
+          "returns": [
+            "hand",
+            "category",
+            "payout",
+            "balance"
+          ]
+        }
+      ],
+      "live_config": {
+        "variant": "Jacks or Better",
+        "paytable": [
+          [
+            "royal_flush",
+            250
+          ],
+          [
+            "straight_flush",
+            50
+          ],
+          [
+            "four_of_a_kind",
+            25
+          ],
+          [
+            "full_house",
+            9
+          ],
+          [
+            "flush",
+            6
+          ],
+          [
+            "straight",
+            4
+          ],
+          [
+            "three_of_a_kind",
+            3
+          ],
+          [
+            "two_pair",
+            2
+          ],
+          [
+            "jacks_or_better",
+            1
+          ]
+        ]
+      },
+      "verified_live": true
+    },
+    {
+      "id": "bingo",
+      "lobby_name": [
+        "1020 Bingo",
+        "Quick Bingo"
+      ],
+      "kind": "shared-round",
+      "opens": [
+        "/tg/bingo",
+        "/tg/static/s552/quick.html?room=quick"
+      ],
+      "rooms": [
+        "main",
+        "quick"
+      ],
+      "endpoints": [
+        {
+          "method": "GET",
+          "path": "/tg/api/bg/on",
+          "auth": false,
+          "fields": [
+            "on",
+            "quick"
+          ]
+        },
+        {
+          "method": "GET",
+          "path": "/tg/api/bg/lobby",
+          "auth": false,
+          "fields": [
+            "now",
+            "jackpot.amount",
+            "jackpot.calls",
+            "jackpot.on",
+            "rooms[].id",
+            "rooms[].name",
+            "rooms[].status",
+            "rooms[].players",
+            "rooms[].cards",
+            "rooms[].prize",
+            "rooms[].stake",
+            "rooms[].reg_end",
+            "rooms[].next_at",
+            "rooms[].k",
+            "rooms[].pattern"
+          ]
+        },
+        {
+          "method": "GET",
+          "path": "/tg/api/bg/config",
+          "auth": false,
+          "fields": [
+            "rooms[].call_seconds",
+            "rooms[].reg_seconds",
+            "rooms[].claim_mode",
+            "rooms[].claim_seconds",
+            "rooms[].pattern",
+            "rooms[].prize_mode",
+            "rooms[].prize_pct",
+            "rooms[].pool",
+            "rooms[].min_cards",
+            "rooms[].max_cards",
+            "rooms[].stake"
+          ]
+        },
+        {
+          "method": "GET",
+          "path": "/tg/api/bg/card",
+          "query": [
+            "n"
+          ],
+          "auth": false,
+          "fields": [
+            "n",
+            "grid"
+          ],
+          "note": "fixed card per number; cacheable"
+        },
+        {
+          "method": "GET",
+          "path": "/tg/api/bg/winners",
+          "auth": false,
+          "fields": [
+            "rows[]"
+          ]
+        },
+        {
+          "method": "GET",
+          "path": "/tg/api/bg/leaders",
+          "auth": false,
+          "fields": [
+            "rows[]"
+          ]
+        },
+        {
+          "method": "GET",
+          "path": "/tg/api/bg/state",
+          "query": [
+            "room",
+            "initData"
+          ],
+          "auth": true,
+          "fields": [
+            "game.id",
+            "game.code",
+            "game.no",
+            "game.k",
+            "game.status (reg|...)",
+            "game.called[]",
+            "game.taken[]",
+            "game.cards_sold",
+            "game.players",
+            "game.prize",
+            "game.pool",
+            "game.reg_end",
+            "game.start_at",
+            "game.ended_at",
+            "game.winners[]",
+            "game.claimed[]",
+            "room{...}",
+            "stats{hot,cold,jackpot,jp_calls,online}",
+            "me",
+            "now",
+            "chat",
+            "scheduled_round"
+          ]
+        },
+        {
+          "method": "GET",
+          "path": "/tg/api/bg/history",
+          "query": [
+            "initData"
+          ],
+          "auth": true
+        },
+        {
+          "method": "POST",
+          "path": "/tg/api/bg/buy",
+          "auth": true,
+          "body": [
+            "initData",
+            "room",
+            "cards"
+          ]
+        },
+        {
+          "method": "POST",
+          "path": "/tg/api/bg/claim",
+          "auth": true,
+          "body": [
+            "initData",
+            "room",
+            "card"
+          ]
+        },
+        {
+          "method": "POST",
+          "path": "/tg/api/bg/chat",
+          "auth": true,
+          "body": [
+            "initData",
+            "room",
+            "m"
+          ]
+        }
+      ],
+      "legacy_endpoints": [
+        "GET /tg/api/bingo/rooms",
+        "GET /tg/api/bingo/state?tier=",
+        "POST /tg/api/bingo/join {tier}"
+      ],
+      "rooms_live": {
+        "main": {
+          "call_seconds": 4,
+          "claim_mode": "manual",
+          "claim_seconds": 16,
+          "reg_seconds": 60,
+          "stake": 10,
+          "prize_pct": 80
+        },
+        "quick": {
+          "call_seconds": 3,
+          "claim_mode": "auto",
+          "claim_seconds": 8,
+          "reg_seconds": 60,
+          "stake": 10,
+          "prize_pct": 80
+        }
+      },
+      "verified_live": true
+    }
+  ],
+  "providers": [
+    {
+      "id": "inout",
+      "name": "InOut Games",
+      "list": {
+        "method": "GET",
+        "path": "/tg/api/inout/games",
+        "query": [
+          "initData"
+        ],
+        "auth": false,
+        "count": 90
+      },
+      "launch": {
+        "method": "GET",
+        "path": "/tg/api/inout/launch",
+        "query": [
+          "initData",
+          "gameMode"
+        ],
+        "auth": true,
+        "returns": [
+          "url"
+        ],
+        "opens": "https://<game>.golden-eggs.games/ (six games: api. or games.golden-eggs.games)",
+        "checked": {
+          "answered": 90,
+          "game_addresses": 90
+        }
+      }
+    },
+    {
+      "id": "mancala",
+      "name": "Mancala Gaming",
+      "list": {
+        "method": "GET",
+        "path": "/tg/api/mancala/games",
+        "query": [
+          "initData",
+          "limit"
+        ],
+        "auth": false,
+        "count": 117
+      },
+      "launch": {
+        "method": "GET",
+        "path": "/tg/api/mancala/launch",
+        "query": [
+          "initData",
+          "gameId"
+        ],
+        "auth": true,
+        "returns": [
+          "url"
+        ],
+        "opens": "https://cloudflarepage.gbfa.xyz/ (forwards to the game's own host)",
+        "checked": {
+          "answered": 117,
+          "game_addresses": 117
+        }
+      }
+    },
+    {
+      "id": "livevegas",
+      "name": "Live Vegas (live casino)",
+      "list": {
+        "method": "GET",
+        "path": "/tg/api/livevegas/games",
+        "query": [
+          "initData"
+        ],
+        "auth": false,
+        "count": 53,
+        "size_kb": 950
+      },
+      "launch": {
+        "method": "GET",
+        "path": "/tg/api/livevegas/launch",
+        "query": [
+          "initData",
+          "gameId"
+        ],
+        "auth": true,
+        "returns": [
+          "url"
+        ],
+        "opens": "https://{roulette,blackjack,blackjackvirt,vipgamesvirt,holdemtexas}.livevegas.live/ (table server in socketUrl)",
+        "checked": {
+          "answered": 53,
+          "game_addresses": 50
+        }
+      }
+    },
+    {
+      "id": "2j",
+      "name": "2J",
+      "list": {
+        "method": "GET",
+        "path": "/tg/api/2j/games",
+        "query": [
+          "initData"
+        ],
+        "auth": true,
+        "fields": [
+          "env",
+          "items[].id",
+          "items[].name",
+          "items[].type",
+          "items[].img",
+          "items[].img_34",
+          "items[].img_named"
+        ],
+        "count": 154,
+        "types": {
+          "Slots": 88,
+          "Multiplayer": 26,
+          "Crypto": 19,
+          "Table": 19,
+          "Fish": 2
+        },
+        "note": "needs a session (401 when logged out); 2J Aviator is id 2036; images on img.et606.com"
+      },
+      "launch": {
+        "method": "GET",
+        "path": "/tg/api/2j/launch",
+        "query": [
+          "framed",
+          "gameId",
+          "back",
+          "initData"
+        ],
+        "auth": true,
+        "returns": [
+          "url"
+        ],
+        "opens": "https://game.wlfun777.link/ (game name in launch)",
+        "checked": {
+          "answered": 154,
+          "game_addresses": 154
+        }
+      }
+    }
+  ],
+  "helpers": [
+    "GET /tg/api/icon-cache?url=",
+    "GET /tg/api/thumb?u=&s="
+  ],
+  "websocket": {
+    "url": "wss://behulusport.com/tg/ws",
+    "auth": false,
+    "messages": [
+      {
+        "type": "aviator_round",
+        "fields": [
+          "round_id",
+          "status",
+          "current_multiplier",
+          "crash_point"
+        ],
+        "statuses": [
+          "betting",
+          "flying",
+          "crashed"
+        ],
+        "observed": {
+          "type": "aviator_round",
+          "round_id": 1999,
+          "status": "crashed",
+          "crash_point": 24.74
+        }
+      }
+    ]
+  },
+  "sibling_hosts_same_code": [
+    "bot.yegna.bet",
+    "tezer.bet",
+    "gofer.bet",
+    "fanosbet.bet",
+    "leobets.bet",
+    "fifagames-et.com",
+    "hot.fifagames-et.com",
+    "bole.fifagames-et.com",
+    "lion.fifagames-et.com",
+    "win.fifagames-et.com"
+  ],
+  "verified_live": "2026-12-25: logged-in browser session (cookie, initData empty); every in-house read endpoint returned 200",
+  "stakes_etb": {
+    "min": 10,
+    "max": 5000
+  },
+  "provider_launches": "endpoints/provider-launches.json"
+}

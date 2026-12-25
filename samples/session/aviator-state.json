@@ -1,0 +1,21 @@
+{
+  "history": [
+    2.36,
+    2.09,
+    1.08,
+    2.32,
+    2.75,
+    1.19,
+    3.36,
+    1.06,
+    1.06,
+    1.05
+  ],
+  "round": {
+    "current_multiplier": 1.92,
+    "live_bets": [],
+    "round_id": 2107,
+    "status": "flying",
+    "total_bets": 0
+  }
+}

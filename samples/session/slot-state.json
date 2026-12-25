@@ -1,0 +1,17 @@
+{
+  "max_stake": 5000,
+  "min_stake": 10,
+  "payouts": {
+    "any_pair": 0.2,
+    "three_of_a_kind": {
+      "7️⃣": 100,
+      "BAR": 25,
+      "⭐": 8,
+      "🍉": 1.5,
+      "🍋": 0.9,
+      "🍒": 0.6,
+      "🔔": 3
+    }
+  },
+  "recent_spins": []
+}
